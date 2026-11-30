@@ -17,7 +17,9 @@ A real-time process analytics dashboard that transforms Chemrich centrifuge hard
 - **Predictive Moisture** — predicts cake moisture at discharge with ±0.6% variance
 - **ROI Dashboard** — quantifies cycle time savings, energy reduction, and rejection rate improvement
 
-## Results (90-Day Pilot — Specialty Resin Facility)
+## Target Performance (Simulated Pilot Scenario)
+
+> The dashboard runs on a physics-based centrifuge simulator. The figures below are the modeled scenario for a specialty resin facility, not measured plant data.
 
 | Metric | Baseline |    AI + Chemrich    |
 |--------|----------|---------------------|
@@ -30,7 +32,7 @@ A real-time process analytics dashboard that transforms Chemrich centrifuge hard
 ## Run Locally
 
 ```bash
-git clone https://github.com/chemenova/ai-node
+git clone https://github.com/Cheme-Nova/ai-node
 cd ai-node
 pip install -r requirements.txt
 streamlit run app.py
@@ -38,7 +40,7 @@ streamlit run app.py
 
 ## Deploy on Streamlit Cloud
 
-1. Fork this repo to `chemenova/ai-node`
+1. Fork this repo
 2. Go to [share.streamlit.io](https://share.streamlit.io)
 3. Connect repo → set `app.py` as main file
 4. Deploy
@@ -53,6 +55,6 @@ streamlit run app.py
 ## About
 
 **ChemeNova LLC** is a U.S.-based AI chemical intelligence company.  
-**Chemrich Global** Chemrich Global is an international chemical manufacturing and distribution company that provides specialty chemicals, high-purity compounds, and advanced formulation solutions along with specialized AI intergrated pharmaceutical equipments. 
+**ChemRich Global** is an international chemical manufacturing and distribution company that provides specialty chemicals, high-purity compounds, and advanced formulation solutions along with specialized AI-integrated pharmaceutical equipment. 
 
-Contact: sm3835@njit.edu
+Contact: shehan@chemenova.com
